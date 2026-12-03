@@ -30,9 +30,9 @@
 - **Para compilar desde el código fuente:** toolchain de Rust (`cargo` y `rustc`) y las librerías gráficas del sistema requeridas por `eframe` / `egui`.
 
 ### Descarga, compilación y uso
-- **Descarga (GitHub Releases):**
-  - Linux (`x86_64`): `release/PackPY-v0.1.0-linux-x86_64.zip`
-  - Windows (`x86_64`): `release/PackPY-v0.1.0-windows-x86_64.zip`
+- **Descarga (GitHub Releases):** [Descargar desde GitHub Releases](https://github.com/pablootero-cl/PackPY/releases)
+  - Linux (`x86_64`): `PackPY-v0.1.0-linux-x86_64.zip`
+  - Windows (`x86_64`): `PackPY-v0.1.0-windows-x86_64.zip`
 
 - **Compilación y ejecución desde el código fuente (Linux / Windows):**
 
@@ -71,9 +71,9 @@ cargo build --release
 - **Build Dependencies:** Rust toolchain (`cargo` and `rustc`) along with the system GUI libraries required by `eframe` / `egui`.
 
 ### Download, Build and Run
-- **Download (GitHub Releases):**
-  - Linux (`x86_64`): `release/PackPY-v0.1.0-linux-x86_64.zip`
-  - Windows (`x86_64`): `release/PackPY-v0.1.0-windows-x86_64.zip`
+- **Download (GitHub Releases):** [Download from GitHub Releases](https://github.com/pablootero-cl/PackPY/releases)
+  - Linux (`x86_64`): `PackPY-v0.1.0-linux-x86_64.zip`
+  - Windows (`x86_64`): `PackPY-v0.1.0-windows-x86_64.zip`
 
 - **Build and run from source (Linux / Windows):**
 
