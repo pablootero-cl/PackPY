@@ -1,0 +1,26 @@
+Archivos generados por Cargo / Rust
+
+/target/
+/*.rs.bk
+*.pdb
+
+Archivos de configuración de IDEs y editores
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+Archivos temporales del sistema operativo
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+Carpetas temporales de pruebas de empaquetado de packpy
+
+build_packpy/
+pycache/
+*.py[cod]
+*.spec
