@@ -1,4 +1,4 @@
-# packpy
+# PackPY
 
 [Español](#español) · [English](#english)
 
